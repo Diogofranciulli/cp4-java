@@ -6,17 +6,12 @@ import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import javax.swing.table.TableRowSorter;
 import java.awt.*;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/**
- * Classe modelo representando um jogo
- */
 class Game {
     private int id;
     private String titulo;
@@ -263,9 +258,7 @@ class GameDAO {
     }
 }
 
-/**
- * Controller - camada de negócio
- */
+
 class GameController {
     private GameDAO dao = new GameDAO();
 
